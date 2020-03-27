@@ -1,1 +1,1 @@
-wfad
+Web-based battleship game with simple style (boxes) to replace the battleships. Music playing in the background that can be toggled off in settings. Voice effects will also be present for every time a shot is taken and when a ship is shot. Visual will be simple and comprehensive. Only offline play is available where players take turn. (idk how this is possible think bout it later) The objective of the game is to destroy all of the opponents ships and when that is met the game ends.
