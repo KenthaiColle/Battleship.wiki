@@ -1,82 +1,116 @@
-SeaGrid.vb = The game grid
-
-**AIHardPlayer**
+**These files are in the src folder :**
+**AIHardPlayer.cs**
 This is a type of player with hard difficulty.
 
 
-**AIMediumPlayer**
+**AIMediumPlayer.cs**
 This is a type of player with medium difficulty.
 
 
-**AIOption**
+**AIOption.cs**
 This is the function to choose the difficulty of the AI Player.
 
 
-**AIPlayer**
+**AIPlayer.cs**
 This is a type of player with easy difficulty. It is the default AI Player.
 
 
-**AttackResult**
+**AttackResult.cs**
 This is a function that displays a textual description of a battleship attack.
 
 
-**BattleShipsGame**
+**BattleShipsGame.cs**
 This is one of the main function of the game. This code adds two player into the game, and ensures that  both players' ships are all deployed before starting the game. It also allows the players to shoot and swap turns between players, and check if players' ships are destroyed.
 
 
-**DeploymentController**
+**DeploymentController.cs**
 This is a function that controls the player's actions during the deployment phase.
 
 
-**Direction**
+**Direction.cs**
 This code creates two enumeration for the direction of the ship's orientation. LeftRight (horizontal) and UpDown (vertical).
 
 
-**DiscoveryController**
+**DiscoveryController.cs**
 This function handles input during the discovery phase of the game. Escape opens the menu, and clicking the mouse will attack a location.
 
 
-**EndingGameController**
+**EndingGameController.cs**
 This function handles interaction at the end of a game. It shows the end result screen, shows the win/lose state.
 
 
-**GameController**
+**GameController.cs**
 This function handles most of the game. It manages user input, and display the current state of the game.
 
 
-**GameLogic**
+**GameLogic.cs**
 This code is used to open a new Graphics Window, load resources, and loop the game until the resources and audio are let free in the end.
 
 
-**GameMain**
+**GameMain.cs**
 This code sets up the Graphics Window and runs the game loop.
 
 
-**GameResources**
+**GameResources.cs**
 This code is used to use all the resources available for the game, such as fonts, images, sounds, music etc.
 
 
-**GameState**
+**GameState.cs**
 This code functions to call other codes to make sure that the game state progresses correctly.
 
 
-**HighScoreController**
+**HighScoreController.cs**
 This code is used to control displaying and collecting high score data.
 
-**ISeaGrid**
+**ISeaGrid.cs**
 This code defines the read only interface of a Grid. It allows the player to see and attack the opponent's grid.
 
-**Menu Controller**
+**Menu Controller.cs**
 This code handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and settings menu.
 
-**Player**
+**Player.cs**
 This code is used to set up a player. The player has its own player grid, and can see the enemy grid. It can also check if all ships are deployed and if all ships are destroyed.
 
-**ResultOfAttack**
+**ResultOfAttack.cs**
 This code is used to arrange the order of results shown after a player attacks.
 
-**SeaGrid**
+**SeaGrid.cs**
 This code is the grid upon which the ships are deployed. This grid is only viewable via the ISeaGrid interface as a read only grid. This can be used in conjucture with the SeaGridAdapter to mask the position of the ships.
 
-**SeaGridAdapter**
+**SeaGridAdapter.cs**
 This code allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+
+**Ship.cs**
+This code is for the player's ships. A ship has all the details about itself. For example the ship name, size, number of hits taken and location.
+
+**Shipname.cs**
+This code is to let the player know what is the type of the current ship.
+
+**Tile.cs**
+This code knows the location of the grids if there is a ship or it has been shot before. It has indicators if the tile has been shot before.
+
+**TileView.cs**
+This code arranges and creates the tiles for the player to view.
+
+
+***
+
+**These files exist in the resources directory :**
+
+**animations**
+This is the animation for the opening of the game that shows the SwinGame splash screen animation.
+
+**bundles**
+These bundles have configurations for the fonts, sound effects, panel, and splash screen.
+
+**fonts**
+This folder consists the fonts used in the game's design.
+
+**images**
+This folder consists of images used in the game's design.
+
+**panels**
+This folder consists of configurations of the panel of the game.
+
+**sounds**
+This folder consists of the sound effects used in the game's design.
