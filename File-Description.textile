@@ -1,63 +1,82 @@
 SeaGrid.vb = The game grid
 
-*AIHardPlayer
+**AIHardPlayer**
 This is a type of player with hard difficulty.
 
 
-*AIMediumPlayer
+**AIMediumPlayer**
 This is a type of player with medium difficulty.
 
 
-*AIOption
+**AIOption**
 This is the function to choose the difficulty of the AI Player.
 
 
-*AIPlayer
+**AIPlayer**
 This is a type of player with easy difficulty. It is the default AI Player.
 
 
-*AttackResult
+**AttackResult**
 This is a function that displays a textual description of a battleship attack.
 
 
-*BattleShipsGame
+**BattleShipsGame**
 This is one of the main function of the game. This code adds two player into the game, and ensures that  both players' ships are all deployed before starting the game. It also allows the players to shoot and swap turns between players, and check if players' ships are destroyed.
 
 
-*DeploymentController
+**DeploymentController**
 This is a function that controls the player's actions during the deployment phase.
 
 
-*Direction
+**Direction**
 This code creates two enumeration for the direction of the ship's orientation. LeftRight (horizontal) and UpDown (vertical).
 
 
-*DiscoveryController
+**DiscoveryController**
 This function handles input during the discovery phase of the game. Escape opens the menu, and clicking the mouse will attack a location.
 
 
-*EndingGameController
+**EndingGameController**
 This function handles interaction at the end of a game. It shows the end result screen, shows the win/lose state.
 
 
-*GameController
+**GameController**
 This function handles most of the game. It manages user input, and display the current state of the game.
 
 
-*GameLogic
+**GameLogic**
 This code is used to open a new Graphics Window, load resources, and loop the game until the resources and audio are let free in the end.
 
 
-*GameMain
+**GameMain**
 This code sets up the Graphics Window and runs the game loop.
 
 
-*GameResources
+**GameResources**
 This code is used to use all the resources available for the game, such as fonts, images, sounds, music etc.
 
 
-*GameState
+**GameState**
 This code functions to call other codes to make sure that the game state progresses correctly.
 
 
-*HighScoreController
+**HighScoreController**
+This code is used to control displaying and collecting high score data.
+
+**ISeaGrid**
+This code defines the read only interface of a Grid. It allows the player to see and attack the opponent's grid.
+
+**Menu Controller**
+This code handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and settings menu.
+
+**Player**
+This code is used to set up a player. The player has its own player grid, and can see the enemy grid. It can also check if all ships are deployed and if all ships are destroyed.
+
+**ResultOfAttack**
+This code is used to arrange the order of results shown after a player attacks.
+
+**SeaGrid**
+This code is the grid upon which the ships are deployed. This grid is only viewable via the ISeaGrid interface as a read only grid. This can be used in conjucture with the SeaGridAdapter to mask the position of the ships.
+
+**SeaGridAdapter**
+This code allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
